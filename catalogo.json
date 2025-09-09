@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "titulo": "Velozes e Furiosos",
+    "subtitulo": "Rob Cohen",
+    "ano": 2001,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRPZrglZn6wabuojpWMK7HKjasMaSSDiP8L7hLVyDwUG3B8BPby&psig=AOvVaw1kabH1vHnmStY3g5Z2G7Xr&ust=1757518967049000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMiw1P6CzI8DFQAAAAAdAAAAABAE",
+    "descricao": "O início da franquia: Brian O’Conner se infiltra nas corridas de rua de Dominic Toretto."
+  },
+  {
+    "id": 2,
+    "titulo": "Mais Velozes e Mais Furiosos",
+    "subtitulo": "John Singleton",
+    "ano": 2003,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTltAJFNn7tw7TQFpg84dJnvtYhN80OTEqUHDy0FJD9KUxCQqqu&psig=AOvVaw24_QPJre48g3mzCox-1w0h&ust=1757519008009000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCIizqZODzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Brian se junta a Roman Pearce em Miami para derrubar um traficante."
+  },
+  {
+    "id": 3,
+    "titulo": "Velozes e Furiosos: Desafio em Tóquio",
+    "subtitulo": "Justin Lin",
+    "ano": 2006,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSakGvPCxFdEdXmMNYD4lQsycayxseGqsjTwlvKLE_rD3qdk6We&psig=AOvVaw17tEFc9Xy0O8XGX9wDSpBN&ust=1757519044932000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPij3qSDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Sean aprende a arte do drift em Tóquio e conhece Han."
+  },
+  {
+    "id": 4,
+    "titulo": "Velozes e Furiosos 4",
+    "subtitulo": "Justin Lin",
+    "ano": 2009,
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/8/8f/Fast_and_Furious_Poster.jpg",
+    "descricao": "Dom e Brian se reencontram para enfrentar um cartel de drogas."
+  },
+  {
+    "id": 5,
+    "titulo": "Velozes e Furiosos 5: Operação Rio",
+    "subtitulo": "Justin Lin",
+    "ano": 2011,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSxCH_bnVcZFmFqfcXsOE53aS1FxbTThiR4Z_sl2lz9t5Y5IjJd&psig=AOvVaw2oBjlWFxw5-8UvyltMOBkj&ust=1757519073930000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPiDlbKDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "A equipe vai ao Brasil para realizar um assalto épico."
+  },
+  {
+    "id": 6,
+    "titulo": "Velozes e Furiosos 6",
+    "subtitulo": "Justin Lin",
+    "ano": 2013,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn1.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcRLWOck4PP78wqrqVxadFKNKC6ycU5AZmwCN3H85G6V5H5T_CMt&psig=AOvVaw2Cua4jltAvPtYt8Sfzmhix&ust=1757519096532000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCOCEo7yDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "A equipe enfrenta Owen Shaw em troca de perdão."
+  },
+  {
+    "id": 7,
+    "titulo": "Velozes e Furiosos 7",
+    "subtitulo": "James Wan",
+    "ano": 2015,
+    "imagem": "https://upload.wikimedia.org/wikipedia/en/b/b8/Furious_7_poster.jpg",
+    "descricao": "Deckard Shaw busca vingança contra a equipe de Dom."
+  },
+  {
+    "id": 8,
+    "titulo": "Velozes e Furiosos 8",
+    "subtitulo": "F. Gary Gray",
+    "ano": 2017,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcTU1_szlm_Wjz3oE57rdulK3breHQ0gzRX3Pi1cVH1XTl8wLHWs&psig=AOvVaw0bKC6pPFXG78qG5dHCqofW&ust=1757519112877000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNCVlcSDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Dom é forçado a trair sua equipe por uma cyberterrorista."
+  },
+  {
+    "id": 9,
+    "titulo": "Velozes e Furiosos: Hobbs & Shaw",
+    "subtitulo": "David Leitch",
+    "ano": 2019,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn3.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcR1lIc2-1S13b-2JlI7ap2LqvTq-NZJ1jl3HxYL7ubb5jZ8p3am&psig=AOvVaw2ERNRRwbC3Zil3URe9d1MP&ust=1757519142190000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMiOitKDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Spin-off onde Hobbs e Shaw se unem contra um vilão geneticamente modificado."
+  },
+  {
+    "id": 10,
+    "titulo": "Velozes e Furiosos 9",
+    "subtitulo": "Justin Lin",
+    "ano": 2021,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcSuBoWrjuaebk6iO7q32iL4d1fXXxHxGONn_ZFYpUW6ZEdkFoSx&psig=AOvVaw11yMAGBjgXSlTml3yCRO_F&ust=1757519161572000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCMC5p9uDzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Dom enfrenta seu irmão Jakob, enquanto Han retorna inesperadamente."
+  },
+  {
+    "id": 11,
+    "titulo": "Velozes e Furiosos 10",
+    "subtitulo": "Louis Leterrier",
+    "ano": 2023,
+    "imagem": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fencrypted-tbn0.gstatic.com%2Fimages%3Fq%3Dtbn%3AANd9GcS9s2BSaJDECRwds94XEFIKi07Fw5015Ts1L-sKM5CmirVEJ-Xt&psig=AOvVaw2MrXXeowXmvxQ0NQynn8QK&ust=1757519204286000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCPjr3--DzI8DFQAAAAAdAAAAABAE",
+    "descricao": "Dante Reyes surge em busca de vingança pela morte de seu pai no Rio de Janeiro."
+  }
+]
